@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>EfCoreSpike.Api</RootNamespace>
+    <AssemblyName>EfCoreSpike.Api</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- EF Core + SQLite provider (used in development / tests) -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore"              Version="9.*" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite"       Version="9.*" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer"    Version="9.*" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design"       Version="9.*">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi"               Version="9.*" />
+    <PackageReference Include="Swashbuckle.AspNetCore"                    Version="7.*" />
+  </ItemGroup>
+
+</Project>

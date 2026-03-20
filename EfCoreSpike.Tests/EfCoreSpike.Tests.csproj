@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <RootNamespace>EfCoreSpike.Tests</RootNamespace>
+    <AssemblyName>EfCoreSpike.Tests</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Project under test -->
+    <ProjectReference Include="..\EfCoreSpike.Api\EfCoreSpike.Api.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- EF Core + in-memory providers -->
+    <PackageReference Include="Microsoft.EntityFrameworkCore"              Version="9.*" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite"       Version="9.*" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory"     Version="9.*" />
+    <PackageReference Include="Microsoft.Data.Sqlite"                      Version="9.*" />
+
+    <!-- Moq — for interaction-verification (mock DbSet approach) -->
+    <PackageReference Include="Moq"                                        Version="4.*" />
+
+    <!-- NUnit test framework -->
+    <PackageReference Include="NUnit"                                      Version="4.*" />
+    <PackageReference Include="NUnit3TestAdapter"                          Version="4.*" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk"                     Version="17.*" />
+    <PackageReference Include="NUnit.Analyzers"                            Version="4.*">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers</IncludeAssets>
+    </PackageReference>
+  </ItemGroup>
+
+</Project>
